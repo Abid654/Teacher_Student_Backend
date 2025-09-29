@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Abid",
+    "email": "abid1222@gmail.com",
+    "password": "Abid@123",
+    "confirmPassword": "Abid@123"
+  },
+  {
+    "name": "Abid",
+    "email": "abid112@gmail.com",
+    "password": "Abid@1234",
+    "confirmPassword": "Abid@1234"
+  }
+]
